@@ -4,13 +4,13 @@
 
 ## Как да го стартирате
 
-1. Разархивирайте ZIP файла.
-2. Отворете `MiniServer.sln` с Visual Studio 2026.
+1. Изтеглете (клонирайте) хранилището.
+2. Отворете `MiniServer/MiniServer.sln` с Visual Studio 2026.
 3. В Solution Explorer: десен бутон върху `MiniServer.WebServer` → Set as Startup Project.
 4. Натиснете F5 (или Ctrl+F5).
 5. Отворете браузър на адрес `http://localhost:8000/`.
 
-От команден ред: `dotnet run --project MiniServer.WebServer`.
+От команден ред (от главната папка на хранилището): `dotnet run --project MiniServer/MiniServer.WebServer`.
 
 Ако Windows Firewall попита за достъп – разрешете (сървърът слуша само на 127.0.0.1, т.е. само на вашия компютър).
 
