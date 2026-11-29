@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="utf-8">
+    <title>Контакти</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <nav><a href="/">Начало</a><a href="/about.html">За нас</a><a href="/contact.html">Контакти</a></nav>
+    <main>
+        <h1>Изпратете съобщение</h1>
+        <!-- method="post" -> данните отиват в тялото на заявката (FormData) -->
+        <form action="/contact" method="post">
+            <label>Име: <input type="text" name="name" required></label>
+            <label>Съобщение: <textarea name="message" rows="4" required></textarea></label>
+            <button type="submit">Изпрати</button>
+        </form>
+    </main>
+</body>
+</html>

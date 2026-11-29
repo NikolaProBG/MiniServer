@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="utf-8">
+    <title>Mini HTTP Server</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <nav><a href="/">Начало</a><a href="/about.html">За нас</a><a href="/contact.html">Контакти</a></nav>
+    <main>
+        <h1>Добре дошли в Mini HTTP Server</h1>
+        <p>Тази страница е <b>статичен HTML файл</b> (wwwroot/index.html), изпратен от нашия собствен C# сървър.</p>
+
+        <h2>Опитайте динамичните маршрути</h2>
+        <ul>
+            <li><a href="/hello?name=Никола">/hello?name=Никола</a> – параметър от query string</li>
+            <li><a href="/time">/time</a> – текущото време на сървъра</li>
+            <li><a href="/request-info?search=nissan&amp;category=SUV#hashtag">/request-info?search=nissan&amp;category=SUV</a> – как е парсната заявката</li>
+            <li><a href="/home">/home</a> – пренасочване (303) към началото</li>
+            <li><a href="/nyama-takava">/nyama-takava</a> – страница 404</li>
+        </ul>
+    </main>
+</body>
+</html>

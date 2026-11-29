@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="MiniServer.HTTP/MiniServer.HTTP.csproj" />
+  <Project Path="MiniServer.WebServer/MiniServer.WebServer.csproj" />
+</Solution>
